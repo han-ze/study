@@ -1,0 +1,28 @@
+def calculator(a, b, op):
+    """根据运算符计算两个数字"""
+    if op == "+":
+        return a + b
+    elif op == "-":
+        return a - b
+    elif op == "*":
+        return a * b
+    elif op == "/":
+        if b == 0:
+            return "warn 除数不能为0"
+        return a / b
+    else:
+        return "不支持的运算符号"
+
+
+def main():
+    # 获取用户输入
+    a = float(input("请输入第一个数字："))
+    b = float(input("请输入第二个数字："))
+    op = input("请输入运算符（+ - * /）")
+
+    result = calculator(a, b, op)
+    print(f"结果：{result}")
+
+
+if name == "_main_":
+    main()
